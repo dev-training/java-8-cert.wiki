@@ -1,4 +1,4 @@
-Object Oriented Programming or OOP (OOP) is a programming paradigm that uses objects in their interactions to design applications and computer programs. It is based on various techniques, including ** inheritance **, ** cohesion **, ** abstraction **, ** polymorphism **, ** coupling **, and ** encapsulation **.
+Object Oriented Programming or OOP (OOP) is a programming paradigm that uses objects in their interactions to design applications and computer programs. It is based on various techniques, including **inheritance**, ** cohesion **, ** abstraction **, ** polymorphism **, ** coupling **, and ** encapsulation **.
 
 ** Encapsulation: ** It deals with hiding irrelevant information from the users of a class and exposing the relevant information. The main goal of data encapsulation is to reduce the level of complexity of software development. By hiding the details of what is needed to perform an operation, using that operation is simpler.
 
